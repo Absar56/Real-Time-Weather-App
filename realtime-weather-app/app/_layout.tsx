@@ -1,4 +1,4 @@
-import { Slot } from 'expo-router';
+import { Slot } from 'expo-router'; 
 import { SafeAreaView, StatusBar, StyleSheet } from 'react-native';
 
 export default function Layout() {
